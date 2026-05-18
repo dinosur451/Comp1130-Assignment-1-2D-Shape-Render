@@ -1,0 +1,32 @@
+
+
+
+
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Shapes Live Preview</title>
+    <style>
+        body { 
+            font-family: sans-serif; 
+            text-align: center; 
+            background: #f0f0f0; 
+            color: #000000; /* Added white text so you can still read the title */
+        }
+        #canvas-container { margin: 20px auto; border: 2px solid #333; background: white; width: 500px; height: 500px; display: inline-block; }
+    </style>
+</head>
+<body>
+    <h1>Shapes Live Preview</h1>
+    <div id="canvas-container">
+        <img id="shapesImage" src="shapesOut.svg" width="500" height="500">
+    </div>
+    <script>
+        setInterval(function() {
+            var img = document.getElementById('shapesImage');
+            img.src = 'shapesOut.svg?t=' + new Date().getTime();
+        }, 1000);
+    </script>
+</body>
+</html>
